@@ -1,0 +1,96 @@
+{
+  "projectType": "saas",
+  "projectName": "Pointer",
+  "projectDescription": "A modern note-taking and productivity workspace with real-time collaboration, task management, whiteboards, and knowledge graphs.",
+  "theme": "palm",
+  "primaryColor": "#504f50",
+  "lightColor": "#161616",
+  "darkColor": "#c1c1c1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "features"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/notes-editor",
+              "features/task-management",
+              "features/whiteboards",
+              "features/knowledge-graph"
+            ]
+          },
+          {
+            "group": "Collaboration",
+            "pages": [
+              "collaboration/real-time-editing",
+              "collaboration/sharing"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guide/organizing-notes",
+              "guide/keyboard-shortcuts",
+              "guide/export-import"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "development/setup",
+              "development/architecture",
+              "development/tech-stack"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "development/tiptap-editor",
+              "development/convex-backend",
+              "development/authentication"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/testing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Rich text editor with TipTap and collaborative editing",
+    "Task management with due dates and tags",
+    "Visual whiteboard using Excalidraw",
+    "Knowledge graph for note connections",
+    "Real-time collaboration via PartyKit and Y.js",
+    "Hierarchical file and folder organization",
+    "Desktop app support with Tauri"
+  ],
+  "publicApiSurface": [
+    "Note CRUD operations (createNoteInDb, updateNoteInDb, deleteNoteInDb)",
+    "Task management (createTask, updateTask, deleteTask, toggleTaskCompletion)",
+    "Whiteboard operations (create, updateWhiteboard, getWhiteboard)",
+    "Real-time collaboration endpoints",
+    "Authentication via Clerk",
+    "Image upload and storage",
+    "Version history and backups"
+  ]
+}
